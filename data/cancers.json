@@ -1,0 +1,754 @@
+[
+ {
+  "id": "breast",
+  "n": "Breast",
+  "g": "Breast",
+  "p": "gland",
+  "ct": "breast cancer",
+  "pm": "breast neoplasms[mh] OR breast cancer[ti]",
+  "cr": "breast cancer",
+  "re": "breast|HER2|HR\\+|triple.negative|TNBC",
+  "m": [
+   "sabcs",
+   "asco",
+   "esmo",
+   "aacr"
+  ],
+  "k": [
+   "ER, PR, HER2 (including HER2-low)",
+   "Germline BRCA1/2 and PALB2",
+   "PD-L1 in metastatic triple negative",
+   "PIK3CA, ESR1 at progression",
+   "Recurrence score if node 0–3, HR+"
+  ],
+  "fda": [
+   "breast cancer"
+  ]
+ },
+ {
+  "id": "nsclc",
+  "n": "Non-small cell lung",
+  "g": "Thoracic",
+  "p": "gland",
+  "ct": "non-small cell lung cancer",
+  "pm": "carcinoma, non-small-cell lung[mh] OR non-small cell lung[ti] OR NSCLC[ti]",
+  "cr": "non-small cell lung cancer",
+  "re": "non.small|NSCLC|lung (cancer|adeno)|EGFR|\\bALK\\b",
+  "m": [
+   "wclc",
+   "asco",
+   "esmo",
+   "aacr"
+  ],
+  "k": [
+   "EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2",
+   "PD-L1 score",
+   "Histology: squamous or not",
+   "Brain MRI from stage II",
+   "Smoking history does not replace testing"
+  ],
+  "fda": [
+   "non-small cell lung cancer"
+  ]
+ },
+ {
+  "id": "sclc",
+  "n": "Small cell lung",
+  "g": "Thoracic",
+  "p": "sheet",
+  "ct": "small cell lung cancer NOT non-small",
+  "pm": "small cell lung carcinoma[mh] OR small-cell lung cancer[ti] NOT non-small[ti]",
+  "cr": "small cell lung cancer",
+  "re": "(?<!non.)small.cell lung|SCLC(?<!NSCLC)|DLL3",
+  "m": [
+   "wclc",
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "Limited or extensive stage",
+   "Brain MRI",
+   "Paraneoplastic syndromes: SIADH, Cushing, LEMS",
+   "Fitness for concurrent chemoradiation"
+  ],
+  "fda": [
+   "small cell lung cancer"
+  ]
+ },
+ {
+  "id": "crc",
+  "n": "Colorectal",
+  "g": "Gastrointestinal",
+  "p": "gland",
+  "ct": "colorectal cancer",
+  "pm": "colorectal neoplasms[mh] OR colorectal cancer[ti] OR colon cancer[ti] OR rectal cancer[ti]",
+  "cr": "colorectal cancer",
+  "re": "colorectal|colon|rectal|rectum|CRC",
+  "m": [
+   "ascogi",
+   "asco",
+   "esmo",
+   "aacr"
+  ],
+  "k": [
+   "MMR or MSI in every patient",
+   "Extended RAS, BRAF V600E, HER2",
+   "Left or right sided primary",
+   "Pelvic MRI for rectal cancer",
+   "Resectability of liver metastases"
+  ],
+  "fda": [
+   "colorectal cancer",
+   "colon cancer"
+  ]
+ },
+ {
+  "id": "gastro",
+  "n": "Gastric and esophageal",
+  "g": "Gastrointestinal",
+  "p": "gland",
+  "ct": "gastric cancer OR esophageal cancer OR gastroesophageal junction adenocarcinoma",
+  "pm": "stomach neoplasms[mh] OR esophageal neoplasms[mh] OR gastric cancer[ti] OR esophageal[ti] OR gastroesophageal[ti]",
+  "cr": "gastric esophageal gastroesophageal cancer",
+  "re": "gastric|esophag|oesophag|gastro.?.?esophageal|stomach",
+  "m": [
+   "ascogi",
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "HER2, PD-L1 CPS, MMR, CLDN18.2",
+   "Adenocarcinoma or squamous",
+   "Endoscopic ultrasound and staging laparoscopy",
+   "Nutrition from the first visit"
+  ],
+  "fda": [
+   "gastric",
+   "esophageal"
+  ]
+ },
+ {
+  "id": "pancreas",
+  "n": "Pancreatic",
+  "g": "Gastrointestinal",
+  "p": "gland",
+  "ct": "pancreatic cancer",
+  "pm": "pancreatic neoplasms[mh] OR pancreatic cancer[ti] OR pancreatic ductal[ti]",
+  "cr": "pancreatic cancer",
+  "re": "pancrea|PDAC",
+  "m": [
+   "ascogi",
+   "asco",
+   "esmo",
+   "aacr"
+  ],
+  "k": [
+   "Germline testing for everyone",
+   "Resectable, borderline or locally advanced",
+   "KRAS and wild-type fusions",
+   "Performance status picks the regimen",
+   "Biliary drainage, enzymes, pain"
+  ],
+  "fda": [
+   "pancreatic adenocarcinoma",
+   "adenocarcinoma of the pancreas",
+   "pancreatic ductal adenocarcinoma"
+  ]
+ },
+ {
+  "id": "liver",
+  "n": "Liver and biliary",
+  "g": "Gastrointestinal",
+  "p": "sheet",
+  "ct": "hepatocellular carcinoma OR cholangiocarcinoma OR biliary tract cancer",
+  "pm": "carcinoma, hepatocellular[mh] OR biliary tract neoplasms[mh] OR hepatocellular[ti] OR cholangiocarcinoma[ti] OR biliary tract[ti]",
+  "cr": "hepatocellular carcinoma biliary tract cancer",
+  "re": "hepatocell|biliary|cholangio|HCC|liver cancer",
+  "m": [
+   "ascogi",
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "Child-Pugh and BCLC stage",
+   "Varices before bevacizumab",
+   "Transplant eligibility",
+   "Biliary: FGFR2, IDH1, HER2, MMR"
+  ],
+  "fda": [
+   "hepatocellular carcinoma",
+   "biliary tract cancer",
+   "cholangiocarcinoma"
+  ]
+ },
+ {
+  "id": "prostate",
+  "n": "Prostate",
+  "g": "Genitourinary",
+  "p": "gland",
+  "ct": "prostate cancer",
+  "pm": "prostatic neoplasms[mh] OR prostate cancer[ti]",
+  "cr": "prostate cancer",
+  "re": "prostat|mCRPC|mHSPC|PSMA",
+  "m": [
+   "ascogu",
+   "asco",
+   "esmo",
+   "astro"
+  ],
+  "k": [
+   "Hormone sensitive or castration resistant",
+   "Volume and timing of metastases",
+   "Germline and tumor HRR, MSI",
+   "PSMA PET",
+   "Bone and cardiovascular health on ADT"
+  ],
+  "fda": [
+   "prostate cancer"
+  ]
+ },
+ {
+  "id": "kidney",
+  "n": "Kidney",
+  "g": "Genitourinary",
+  "p": "nest",
+  "ct": "renal cell carcinoma",
+  "pm": "carcinoma, renal cell[mh] OR renal cell[ti]",
+  "cr": "renal cell carcinoma",
+  "re": "renal|kidney|RCC",
+  "m": [
+   "ascogu",
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "IMDC risk group",
+   "Clear cell or variant histology",
+   "Germline VHL, FH, SDH, MET if young or multifocal",
+   "Candidates for surveillance"
+  ],
+  "fda": [
+   "renal cell carcinoma"
+  ]
+ },
+ {
+  "id": "bladder",
+  "n": "Bladder and urothelial",
+  "g": "Genitourinary",
+  "p": "nest",
+  "ct": "urothelial carcinoma OR bladder cancer",
+  "pm": "urinary bladder neoplasms[mh] OR urothelial[ti] OR bladder cancer[ti]",
+  "cr": "bladder urothelial cancer",
+  "re": "bladder|urothel|MIBC",
+  "m": [
+   "ascogu",
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "Muscle in the TURBT specimen",
+   "Cisplatin eligibility",
+   "FGFR3 and HER2",
+   "Neuropathy, glucose and skin before enfortumab"
+  ],
+  "fda": [
+   "urothelial carcinoma",
+   "bladder cancer"
+  ]
+ },
+ {
+  "id": "testis",
+  "n": "Testicular and germ cell",
+  "g": "Genitourinary",
+  "p": "nest",
+  "ct": "germ cell tumor OR testicular cancer",
+  "pm": "testicular neoplasms[mh] OR germ cell tumor[ti] OR germ cell tumour[ti] OR seminoma[ti]",
+  "cr": "germ cell tumor testicular",
+  "re": "germ.cell|testic|seminoma|testis",
+  "m": [
+   "ascogu",
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "AFP, hCG, LDH after orchiectomy",
+   "IGCCCG risk",
+   "Sperm banking before treatment",
+   "Late effects and survivorship"
+  ],
+  "fda": [
+   "testicular"
+  ]
+ },
+ {
+  "id": "ovary",
+  "n": "Ovarian",
+  "g": "Gynecologic",
+  "p": "gland",
+  "ct": "ovarian cancer",
+  "pm": "ovarian neoplasms[mh] OR ovarian cancer[ti] OR ovarian carcinoma[ti]",
+  "cr": "ovarian cancer",
+  "re": "ovar",
+  "m": [
+   "asco",
+   "esmo",
+   "aacr"
+  ],
+  "k": [
+   "Germline and tumor BRCA",
+   "HRD status",
+   "FRα and HER2 at recurrence",
+   "Primary or interval debulking",
+   "Platinum-free interval"
+  ],
+  "fda": [
+   "ovarian cancer",
+   "ovarian, fallopian"
+  ]
+ },
+ {
+  "id": "uterus",
+  "n": "Endometrial and cervical",
+  "g": "Gynecologic",
+  "p": "gland",
+  "ct": "endometrial cancer OR cervical cancer",
+  "pm": "endometrial neoplasms[mh] OR uterine cervical neoplasms[mh] OR endometrial cancer[ti] OR cervical cancer[ti]",
+  "cr": "endometrial cervical cancer",
+  "re": "endometri(al|oid) (ca|ad)|cervical (ca|sq|ad)|cervix|uterine",
+  "m": [
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "Endometrial: POLE, MMR, p53, NSMP",
+   "HER2 in serous disease",
+   "Cervix: PD-L1 CPS",
+   "Lynch testing if MMR deficient"
+  ],
+  "fda": [
+   "endometrial carcinoma",
+   "endometrial cancer",
+   "cervical cancer"
+  ]
+ },
+ {
+  "id": "melanoma",
+  "n": "Melanoma",
+  "g": "Skin",
+  "p": "nest",
+  "ct": "melanoma",
+  "pm": "melanoma[mh] OR melanoma[ti]",
+  "cr": "melanoma",
+  "re": "melanom",
+  "m": [
+   "asco",
+   "esmo",
+   "aacr"
+  ],
+  "k": [
+   "BRAF V600",
+   "Neoadjuvant candidate if nodes are palpable",
+   "LDH and brain MRI",
+   "Uveal, acral and mucosal behave differently",
+   "Autoimmune history"
+  ],
+  "fda": [
+   "melanoma"
+  ]
+ },
+ {
+  "id": "headneck",
+  "n": "Head and neck",
+  "g": "Head and neck",
+  "p": "nest",
+  "ct": "head and neck squamous cell carcinoma",
+  "pm": "squamous cell carcinoma of head and neck[mh] OR head and neck[ti] OR oropharyngeal[ti] OR nasopharyngeal[ti]",
+  "cr": "head and neck squamous cell carcinoma",
+  "re": "head.and.neck|HNSCC|oropharyn|nasopharyn|laryn|oral (cavity|squam)",
+  "m": [
+   "asco",
+   "esmo",
+   "astro"
+  ],
+  "k": [
+   "p16/HPV for oropharynx, EBV for nasopharynx",
+   "PD-L1 CPS",
+   "Dental, speech and swallow review first",
+   "Cisplatin eligibility"
+  ],
+  "fda": [
+   "head and neck",
+   "nasopharyngeal carcinoma"
+  ]
+ },
+ {
+  "id": "cns",
+  "n": "Brain tumors",
+  "g": "Central nervous system",
+  "p": "spindle",
+  "ct": "glioblastoma OR glioma",
+  "pm": "glioma[mh] OR glioblastoma[ti] OR glioma[ti]",
+  "cr": "glioblastoma glioma",
+  "re": "gliobl|glioma|astrocyt|IDH.mut",
+  "m": [
+   "sno",
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "IDH and 1p/19q",
+   "MGMT promoter methylation",
+   "H3 K27 alteration in midline tumors",
+   "Steroids, seizures and driving"
+  ],
+  "fda": [
+   "glioblastoma",
+   "astrocytoma",
+   "glioma"
+  ]
+ },
+ {
+  "id": "sarcoma",
+  "n": "Sarcoma and GIST",
+  "g": "Sarcoma",
+  "p": "spindle",
+  "ct": "sarcoma OR gastrointestinal stromal tumor",
+  "pm": "sarcoma[mh] OR sarcoma[ti] OR gastrointestinal stromal[ti]",
+  "cr": "sarcoma gastrointestinal stromal tumor",
+  "re": "sarcom|GIST|stromal tumou?r|desmoid",
+  "m": [
+   "asco",
+   "esmo"
+  ],
+  "k": [
+   "Expert pathology review",
+   "Biopsy planned with the surgeon",
+   "GIST: KIT and PDGFRA genotype",
+   "Fusion testing by subtype"
+  ],
+  "fda": [
+   "sarcoma",
+   "gastrointestinal stromal tumor",
+   "desmoid"
+  ]
+ },
+ {
+  "id": "myeloma",
+  "n": "Multiple myeloma",
+  "g": "Hematologic",
+  "p": "plasma",
+  "ct": "multiple myeloma",
+  "pm": "multiple myeloma[mh] OR myeloma[ti]",
+  "cr": "multiple myeloma",
+  "re": "myelom",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "k": [
+   "Transplant eligibility and frailty",
+   "FISH: del(17p), t(4;14), 1q gain",
+   "R-ISS stage",
+   "MRD",
+   "Bone, kidney and infection care"
+  ],
+  "fda": [
+   "multiple myeloma"
+  ]
+ },
+ {
+  "id": "lymphoma",
+  "n": "B-cell lymphoma",
+  "g": "Hematologic",
+  "p": "sheet",
+  "ct": "non-hodgkin lymphoma",
+  "pm": "lymphoma, non-hodgkin[mh] OR B-cell lymphoma[ti] OR follicular lymphoma[ti] OR mantle cell[ti]",
+  "cr": "large B-cell follicular mantle cell lymphoma",
+  "re": "b.cell lymph|DLBCL|LBCL|follicular lymph|mantle|marginal zone|indolent",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "k": [
+   "Excisional biopsy when possible",
+   "MYC, BCL2, BCL6 by FISH",
+   "Cell of origin",
+   "Hepatitis B before anti-CD20",
+   "CNS relapse risk"
+  ],
+  "fda": [
+   "b-cell lymphoma",
+   "follicular lymphoma",
+   "mantle cell lymphoma"
+  ]
+ },
+ {
+  "id": "hodgkin",
+  "n": "Hodgkin lymphoma",
+  "g": "Hematologic",
+  "p": "sheet",
+  "ct": "hodgkin lymphoma NOT non-hodgkin",
+  "pm": "hodgkin disease[mh] OR hodgkin lymphoma[ti] NOT non-hodgkin[ti]",
+  "cr": "hodgkin lymphoma",
+  "re": "(?<!non.)hodgkin",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "k": [
+   "Early favorable, unfavorable or advanced",
+   "Baseline and interim PET",
+   "Lung and heart function",
+   "Fertility before treatment"
+  ],
+  "fda": [
+   "hodgkin lymphoma"
+  ]
+ },
+ {
+  "id": "cll",
+  "n": "Chronic lymphocytic leukemia",
+  "g": "Hematologic",
+  "p": "blood",
+  "ct": "chronic lymphocytic leukemia",
+  "pm": "leukemia, lymphocytic, chronic, b-cell[mh] OR chronic lymphocytic[ti]",
+  "cr": "chronic lymphocytic leukemia",
+  "re": "chronic lymphocytic|\\bCLL\\b",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "k": [
+   "Does this patient need treatment yet?",
+   "del(17p) and TP53",
+   "IGHV mutation",
+   "BTK and PLCG2 at resistance",
+   "Richter transformation"
+  ],
+  "fda": [
+   "chronic lymphocytic leukemia"
+  ]
+ },
+ {
+  "id": "aml",
+  "n": "Acute myeloid leukemia",
+  "g": "Hematologic",
+  "p": "blood",
+  "ct": "acute myeloid leukemia",
+  "pm": "leukemia, myeloid, acute[mh] OR acute myeloid leukemia[ti] OR acute promyelocytic[ti]",
+  "cr": "acute myeloid leukemia",
+  "re": "acute (myel|promyel)|\\bAML\\b",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "k": [
+   "Rule out APL first",
+   "FLT3 and IDH results before choosing induction",
+   "NPM1, KMT2A, TP53",
+   "ELN risk",
+   "Transplant referral in first remission"
+  ],
+  "fda": [
+   "acute myeloid leukemia",
+   "acute promyelocytic leukemia"
+  ]
+ },
+ {
+  "id": "all",
+  "n": "Acute lymphoblastic leukemia",
+  "g": "Hematologic",
+  "p": "blood",
+  "ct": "acute lymphoblastic leukemia",
+  "pm": "precursor cell lymphoblastic leukemia-lymphoma[mh] OR acute lymphoblastic[ti]",
+  "cr": "acute lymphoblastic leukemia",
+  "re": "lymphoblastic|\\bB-ALL\\b",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "k": [
+   "Philadelphia chromosome status",
+   "MRD after induction",
+   "CD19, CD20, CD22",
+   "CNS prophylaxis",
+   "Ph-like and KMT2A"
+  ],
+  "fda": [
+   "acute lymphoblastic leukemia"
+  ]
+ },
+ {
+  "id": "mds",
+  "n": "Myelodysplastic syndromes",
+  "g": "Hematologic",
+  "p": "blood",
+  "ct": "myelodysplastic syndrome",
+  "pm": "myelodysplastic syndromes[mh] OR myelodysplastic[ti]",
+  "cr": "myelodysplastic syndromes",
+  "re": "myelodysplas|\\bMDS\\b|\\bCMML\\b",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "k": [
+   "IPSS-R and IPSS-M",
+   "SF3B1, TP53, del(5q)",
+   "Erythropoietin level",
+   "Iron and transfusion burden",
+   "Transplant candidacy"
+  ],
+  "fda": [
+   "myelodysplastic"
+  ]
+ },
+ {
+  "id": "mpn",
+  "n": "CML and myeloproliferative",
+  "g": "Hematologic",
+  "p": "blood",
+  "ct": "chronic myeloid leukemia OR myelofibrosis OR polycythemia vera OR essential thrombocythemia",
+  "pm": "leukemia, myelogenous, chronic, bcr-abl positive[mh] OR myeloproliferative disorders[mh:noexp] OR chronic myeloid leukemia[ti] OR myelofibrosis[ti] OR polycythemia vera[ti]",
+  "cr": "chronic myeloid leukemia myelofibrosis polycythemia vera",
+  "re": "chronic myel(oid|ogenous)|\\bCML\\b|myelofib|polycyth|thrombocythemia|myeloprolif",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "k": [
+   "BCR::ABL1 first",
+   "JAK2, CALR, MPL",
+   "Thrombosis risk",
+   "Cardiovascular risk before a TKI",
+   "BCR::ABL1 on the international scale"
+  ],
+  "fda": [
+   "chronic myeloid leukemia",
+   "myelofibrosis",
+   "polycythemia vera"
+  ]
+ },
+ {
+  "id": "meso",
+  "n": "Mesothelioma",
+  "g": "Thoracic",
+  "p": "spindle",
+  "ct": "mesothelioma",
+  "pm": "mesothelioma[mh] OR mesothelioma[ti]",
+  "cr": "mesothelioma",
+  "re": "mesotheliom",
+  "m": [
+   "wclc",
+   "asco",
+   "esmo"
+  ],
+  "fda": [
+   "mesothelioma"
+  ],
+  "k": [
+   "Epithelioid or non-epithelioid",
+   "Pleural or peritoneal",
+   "Germline BAP1",
+   "Asbestos exposure and compensation",
+   "Fluid control early"
+  ]
+ },
+ {
+  "id": "thyroid",
+  "n": "Thyroid",
+  "g": "Head and neck",
+  "p": "gland",
+  "ct": "thyroid cancer",
+  "pm": "thyroid neoplasms[mh] OR thyroid cancer[ti] OR thyroid carcinoma[ti]",
+  "cr": "thyroid cancer",
+  "re": "thyroid",
+  "m": [
+   "asco",
+   "esmo"
+  ],
+  "fda": [
+   "thyroid cancer"
+  ],
+  "k": [
+   "Differentiated, medullary or anaplastic",
+   "Radioiodine refractory or not",
+   "BRAF V600E, RET, NTRK",
+   "Germline RET in medullary disease",
+   "Anaplastic: airway and BRAF the same day"
+  ]
+ },
+ {
+  "id": "net",
+  "n": "Neuroendocrine tumors",
+  "g": "Gastrointestinal",
+  "p": "nest",
+  "ct": "neuroendocrine tumor OR neuroendocrine carcinoma",
+  "pm": "neuroendocrine tumors[majr:noexp] OR carcinoid tumor[mh] OR neuroendocrine tum*[ti] OR neuroendocrine neoplasm*[ti] OR neuroendocrine carcinoma[ti]",
+  "cr": "neuroendocrine tumors",
+  "re": "neuroendocrine|carcinoid|\\bGEP-?NETs?\\b",
+  "m": [
+   "ascogi",
+   "asco",
+   "esmo"
+  ],
+  "fda": [
+   "neuroendocrine tumors"
+  ],
+  "k": [
+   "Grade and Ki-67",
+   "Well-differentiated tumor or carcinoma",
+   "Somatostatin receptor PET",
+   "Hormone syndrome and carcinoid heart disease",
+   "MEN1 and other inherited causes"
+  ]
+ },
+ {
+  "id": "skin",
+  "n": "Merkel cell and other skin cancers",
+  "g": "Skin",
+  "p": "sheet",
+  "ct": "merkel cell carcinoma OR cutaneous squamous cell carcinoma OR basal cell carcinoma",
+  "pm": "carcinoma, merkel cell[mh] OR carcinoma, basal cell[mh] OR merkel cell[ti] OR cutaneous squamous[ti] OR basal cell carcinoma[ti]",
+  "cr": "merkel cell cutaneous squamous cell carcinoma",
+  "re": "merkel|cutaneous squam|basal.cell|\\bcSCC\\b",
+  "m": [
+   "asco",
+   "esmo"
+  ],
+  "fda": [
+   "merkel cell carcinoma",
+   "cutaneous squamous cell carcinoma",
+   "basal cell carcinoma"
+  ],
+  "k": [
+   "Immunosuppression or transplant",
+   "Resectable without loss of function?",
+   "Merkel: sentinel node and polyomavirus",
+   "Basal cell syndrome"
+  ]
+ },
+ {
+  "id": "ptcl",
+  "n": "T-cell lymphoma",
+  "g": "Hematologic",
+  "p": "sheet",
+  "ct": "T-cell lymphoma",
+  "pm": "lymphoma, t-cell[mh] OR T-cell lymphoma[ti]",
+  "cr": "T-cell lymphoma",
+  "re": "T.cell lymph|\\b(P|C)TCL\\b|mycosis|S[ée]zary",
+  "m": [
+   "ash",
+   "asco"
+  ],
+  "fda": [
+   "T-cell lymphoma"
+  ],
+  "k": [
+   "CD30 and ALK status",
+   "Expert hematopathology",
+   "HTLV-1 and EBV",
+   "Cutaneous or systemic",
+   "Hemophagocytic syndrome"
+  ]
+ }
+]
