@@ -130,6 +130,8 @@ for (const c of cancers.filter(c => !only.length || only.includes(c.id))) {
   }
   try { const top = (out.meetings || []).flatMap(m => m.rows.slice(0, 12).map(r => r.nct)); out.designs = { ...await designs([...(out.papers || []).map(p => p.nct), ...top]) }; }
   catch (e) { bad++; console.warn(c.id, 'designs', e.message); }
+  // An abstract may cite an earlier trial's registration. If its title says phase 3 and the record is not, drop the link.
+  for (const m of out.meetings || []) for (const r of m.rows) { const g = out.designs?.[r.nct]; if (g && /phase (3|III)\b/i.test(r.t) && g.ph && !/3/.test(g.ph)) r.nct = ''; }
   await writeFile(at(c.id + '.json'), JSON.stringify(out));
   console.log(c.id, 'papers', out.papers?.length, '| FDA', out.fda?.length, '| designs', Object.keys(out.designs || {}).length, '| recruiting', out.trials?.total, '|', (out.meetings || []).map(m => `${m.n} ${m.year}: ${m.rows.length}`).join(', '));
 }

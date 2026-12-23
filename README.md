@@ -35,3 +35,7 @@ Preview locally: `python3 -m http.server`, then open http://localhost:8000
 - `node living.mjs full` reads every record again. `node search.mjs` rebuilds the site search.
 
 This is a machine-extracted evidence map. It is not a systematic review until people have screened, extracted and judged risk of bias in duplicate.
+
+## Open trials
+
+The open trials page reads ClinicalTrials.gov live in the visitor's browser, so nothing is stored here and nothing needs refreshing.
